@@ -39,6 +39,6 @@
     "typescript": "^5.2.2"
   },
   "dependencies": {
-    "@vscode/vsce": "^3.2.1"
+    "@vscode/vsce": "^4.1.1"
   }
 }
