@@ -29,6 +29,9 @@ If you're running on Ubuntu, **do not use the snap packaging for node**. It does
 To generate a bundle (`.vsix` file) that you can install into VSCode locally, run the following command:
 
 ```bash
+npm run package
+
+# or:
 npx vsce package
 ```
 
