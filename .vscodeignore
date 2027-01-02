@@ -1,0 +1,19 @@
+.git/
+.github/
+.vscode/
+.vscode-test/
+
+*.patch
+*.vsix
+
+*.tgz
+*.tar.gz
+
+src/
+**/*.ts
+**/*.map
+test/
+TODO.md
+
+# Do NOT ignore built extension files
+!out/**
