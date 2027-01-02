@@ -35,4 +35,4 @@ npm run package
 npx vsce package
 ```
 
-This will build a file with a name like `titlebar-colour-0.0.9.vsix`.
+This will build a file with a name like `titlebar-colour-0.0.11.vsix`.
